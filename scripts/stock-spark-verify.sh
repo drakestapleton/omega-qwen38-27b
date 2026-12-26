@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # External Stock DGX Spark Verification & Receipt Generator for omega-qwen38-27b.
 # Defaults to Exact FP8 reference mode (--mode fp8); also supports w4 and w4-mtp.
 set -eu

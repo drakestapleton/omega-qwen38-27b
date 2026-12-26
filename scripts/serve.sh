@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Launch the pure seeded-Omega Zero-CUDA Qwen 3.8 27B OpenAI-compatible HTTP server.
 # Reference default: Exact FP8 (--fp8) + 128K context window.
 # Opt-in speed modes: --w4 (Full-W4), --nvfp4 (Native SM121 OMMA), --mtp / --mtp4 / --mtp8 (auto-selects W4).

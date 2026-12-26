@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Build all pure seeded-Omega Zero-CUDA GB10 binaries (q38-decode, q38-serve, apu-fullchip)
 # from the omega-mv commit pinned in omega-mv.lock.
 set -eu
