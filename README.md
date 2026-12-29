@@ -135,7 +135,7 @@ All binaries are compiled purely by `seed/out/omc` (`not a dynamic executable` u
 
 ### 1. Build from Pinned `omega-mv` (or Download [`v0.1.0-fp8-reference`](https://github.com/drakestapleton/omega-qwen38-27b/releases/tag/v0.1.0-fp8-reference))
 ```sh
-git clone https://interplane.io/drakestapleton/omega-mv.git ../omega-mv
+git clone https://github.com/drakestapleton/omega-mv.git ../omega-mv
 git -C ../omega-mv checkout 37e6d7247c82c18ee44fee041ca3c63e7397f6f5
 
 sh scripts/build.sh
